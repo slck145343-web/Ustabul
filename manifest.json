@@ -1,0 +1,35 @@
+
+{
+  "name": "UstaBul: Usta ve Teklif Platformu",
+  "short_name": "UstaBul",
+  "description": "Ustanı bul, teklifini ver, işini bitir.",
+  "start_url": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#FFD100",
+  "theme_color": "#FFD100",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3522/3522675.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3522/3522675.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1080&auto=format&fit=crop",
+      "sizes": "1080x1920",
+      "type": "image/jpg",
+      "form_factor": "narrow",
+      "label": "Ana Ekran"
+    }
+  ]
+}
